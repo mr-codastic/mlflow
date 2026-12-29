@@ -51,6 +51,8 @@ older MLflow releases may not have a corresponding chart.
 helm install mlflow ./charts --namespace mlflow --create-namespace
 ```
 
+> These commands need a backend store. Set `mlflow.backendStoreUri` or `mlflow.backendStoreUriFrom`, or the install fails. For a working example, see Quick Start.
+
 With custom values:
 
 ```bash
@@ -59,6 +61,8 @@ helm install mlflow ./charts \
   --create-namespace \
   -f my-values.yaml
 ```
+
+> These commands need a backend store. Set `mlflow.backendStoreUri` or `mlflow.backendStoreUriFrom`, or the install fails. For a working example, see Quick Start.
 
 ## Quick Start: Shared Dev Instance
 

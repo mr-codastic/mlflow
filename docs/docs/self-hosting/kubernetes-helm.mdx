@@ -55,6 +55,8 @@ Alternatively, download [the chart source](https://github.com/mlflow/mlflow/tree
 helm install mlflow ./charts --namespace mlflow --create-namespace
 ```
 
+> These commands need a backend store. Set `mlflow.backendStoreUri` or `mlflow.backendStoreUriFrom`, or the install fails. For a working example, see Quick Start.
+
 The examples on this page install from a local checkout. In the `helm install` and `helm upgrade` commands, `./charts` can be replaced with `oci://ghcr.io/mlflow/charts/mlflow --version <version>`, but examples that pass repo-local files (such as `charts/example-mlflow-charts.yaml`) still need those files checked out locally.
 
 For the full list of configurable values, see [the chart README](https://github.com/mlflow/mlflow/blob/master/charts/README.md) or run:
